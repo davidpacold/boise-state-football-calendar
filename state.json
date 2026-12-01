@@ -1,168 +1,165 @@
 {
   "events": {
-    "boisestate-football-2025-08-30@boise-state-football-calendar": {
-      "fingerprint": "382123f9b04ae0d218d65bc9215e7f44ca273b3fe8dd03857b5a1e43d1635afb",
-      "location_fingerprint": "0c513039078e6c24254ae1a437846c5bcde0482719568cda8ade0c6eb87461db",
+    "boisestate-football-2025-08-28@boise-state-football-calendar": {
+      "fingerprint": "619ff00c6069b9587cdeeb118117c1c8e0776471c1467b1c0e16bcb5952c486d",
+      "location_fingerprint": "c8ae75e70e4a1a7dc666daf9a8fc720ffc9bf4dd27669627a11c0870c050c530",
       "sequence": 0
     },
     "boisestate-football-2025-09-06@boise-state-football-calendar": {
-      "fingerprint": "9a8ba0e9d42bcdc913dd722d997739c6bf547b7155c7860894bfd34c8ed207e1",
-      "location_fingerprint": "0c513039078e6c24254ae1a437846c5bcde0482719568cda8ade0c6eb87461db",
-      "location_modified": "20261123T231037Z",
-      "sequence": 6
+      "fingerprint": "6ba9d37f30a8ab965ade5834d6e08e50172f77eae9c59fb02dc731aa92624372",
+      "location_fingerprint": "c8ae75e70e4a1a7dc666daf9a8fc720ffc9bf4dd27669627a11c0870c050c530",
+      "location_modified": "20261201T004638Z",
+      "sequence": 8
     },
-    "boisestate-football-2025-09-12@boise-state-football-calendar": {
-      "fingerprint": "0a8d1e979a59c6945c78160b15c8e55639af6af0ac9765c38cd5fb713c68743c",
-      "location_fingerprint": "0c513039078e6c24254ae1a437846c5bcde0482719568cda8ade0c6eb87461db",
+    "boisestate-football-2025-09-13@boise-state-football-calendar": {
+      "fingerprint": "30f02b06ceebe1eeaddfa92ed25a2488563c04e9f204124105356b7d399f261d",
+      "location_fingerprint": "fda283b5adc53c6f5cc335c85c6889b286b1f8a945936f520a3ebb676b3c4870",
       "sequence": 0
     },
     "boisestate-football-2025-09-27@boise-state-football-calendar": {
-      "fingerprint": "983a70a888d02c698157a1a248e21a352a4dbb55599af36a29552e21af64086f",
-      "location_fingerprint": "c0cd1e5a8906e0cf3358497e056ec6e35ff853d121f53b281d255aedb9bd0b8e",
-      "location_modified": "20261123T231037Z",
-      "sequence": 2
+      "fingerprint": "049c282c571752241639bbbe017112d839446fcfbd5a7eb46c3ba5cf107211d5",
+      "location_fingerprint": "c8ae75e70e4a1a7dc666daf9a8fc720ffc9bf4dd27669627a11c0870c050c530",
+      "location_modified": "20261201T004638Z",
+      "sequence": 4
     },
     "boisestate-football-2025-10-04@boise-state-football-calendar": {
-      "fingerprint": "7730b1d83877bf39e9be0d64e8f9fa1927b5c0baeb482a706afaaf31f37f4072",
-      "location_fingerprint": "0c513039078e6c24254ae1a437846c5bcde0482719568cda8ade0c6eb87461db",
-      "location_modified": "20261123T231037Z",
-      "sequence": 21
+      "fingerprint": "de1d2a2f9b9dce8dd4aa26ad7243b02a9acb6741d22f245c71b216317a7e35c1",
+      "location_fingerprint": "883f2abceff0795792d50752aee20c77c1f95970a2a86cd5f7b47614416c6c0f",
+      "location_modified": "20261201T004638Z",
+      "sequence": 23
     },
     "boisestate-football-2025-10-11@boise-state-football-calendar": {
-      "fingerprint": "f0a1027e8f194cbeef378f71ddfe50c7961c374e6006410845ef3eb5e52880db",
-      "location_fingerprint": "0c513039078e6c24254ae1a437846c5bcde0482719568cda8ade0c6eb87461db",
-      "location_modified": "20261123T231037Z",
-      "sequence": 19
+      "fingerprint": "d2248a50462c8fbbb4adf2714a4bc3a53d584a5a63fc496512e681d0539e3a19",
+      "location_fingerprint": "c8ae75e70e4a1a7dc666daf9a8fc720ffc9bf4dd27669627a11c0870c050c530",
+      "location_modified": "20261201T004638Z",
+      "sequence": 21
     },
-    "boisestate-football-2025-10-18@boise-state-football-calendar": {
-      "fingerprint": "64a95336e8b789957132481fd915722d441fa71fb743205b2e2e51b1c3493d26",
-      "location_fingerprint": "8031ffad45b124377d7b28f277c74722450efdc417f4f468ddb609c5fb7998d6",
+    "boisestate-football-2025-10-17@boise-state-football-calendar": {
+      "fingerprint": "c433bd2a5ca307bb27e28a6498b4974670de2c193846b74f9ae2165c22467e4e",
+      "location_fingerprint": "c8ae75e70e4a1a7dc666daf9a8fc720ffc9bf4dd27669627a11c0870c050c530",
+      "sequence": 0
+    },
+    "boisestate-football-2025-10-25@boise-state-football-calendar": {
+      "fingerprint": "512e9fb6ecfb54ad5e3f6191b0f184ecbfab1d2b5e0aa52669684f9185935000",
+      "location_fingerprint": "6f585a13b0ba2abdcd433fa52bc811f62af308a274f684c6f24a41bc5d799ba6",
       "sequence": 0
     },
     "boisestate-football-2025-11-01@boise-state-football-calendar": {
-      "fingerprint": "6f6d01b2a8944857020de2e1c08f5227fa6d3bf9817d52bd693a189be25e4cb1",
-      "location_fingerprint": "e27902ad5ff138ab0150593830bfc456d8978e1dcccc65a116b07b617a8f6868",
-      "location_modified": "20261123T231037Z",
-      "sequence": 18
+      "fingerprint": "05d70c474eb346bac122e57c287cee4fa4e5b565910ba51da577265c3f49cdd9",
+      "location_fingerprint": "c8ae75e70e4a1a7dc666daf9a8fc720ffc9bf4dd27669627a11c0870c050c530",
+      "location_modified": "20261201T004638Z",
+      "sequence": 20
     },
-    "boisestate-football-2025-11-08@boise-state-football-calendar": {
-      "fingerprint": "64c901b2e03c7427e671ac8085a9ebad0b82bea3b0768978468f35df9a3e372f",
-      "location_fingerprint": "0c513039078e6c24254ae1a437846c5bcde0482719568cda8ade0c6eb87461db",
-      "location_modified": "20261123T231037Z",
-      "sequence": 2
-    },
-    "boisestate-football-2025-11-15@boise-state-football-calendar": {
-      "fingerprint": "a9d7705dc86686b7fce8de69f72bdb465bc5dad1b2d3922860e02dc55ea33f32",
-      "location_fingerprint": "f5813f94077b65d2bd766c0a9389d1e6d1aa2f0752f681e2261d28dd3c298110",
+    "boisestate-football-2025-11-14@boise-state-football-calendar": {
+      "fingerprint": "b6c949873c87e11e1737b5e60bb71e7723da977cdb0c6ecd023f8e6cc2531abe",
+      "location_fingerprint": "cf304a6e99458046d6dbe5ed11ae800994784e25077250b3de3fd16918a26aa1",
       "sequence": 0
     },
     "boisestate-football-2025-11-22@boise-state-football-calendar": {
-      "fingerprint": "278825370878116c1242dcabb8525d32d54838dab887be49aa022484bf6b89ec",
-      "location_fingerprint": "9c987103e53e2982c99ef435c59eff41192f54249c513e46462adc20a894e9bc",
-      "location_modified": "20261123T231037Z",
-      "sequence": 4
+      "fingerprint": "a640600ef3151fa7f522e61dd255eda35c187788d45e9beb56d2881bcae620b2",
+      "location_fingerprint": "ea63fd7e00f48cc0a958725f2aa211529c17bef3f8c9ac822f262598c2ef0d5f",
+      "location_modified": "20261201T004638Z",
+      "sequence": 6
     },
-    "boisestate-football-2025-11-28@boise-state-football-calendar": {
-      "fingerprint": "40c14fce445f4f6b75d4ff3add00aae69c3753b087b48c66953fb422b44ce61e",
-      "location_fingerprint": "0bfe11d0e6c78ec87b92f3ce392f1629f8895e815edf40b8e4b395f0502866e6",
-      "location_modified": "20261123T231037Z",
-      "sequence": 4
-    },
-    "boisestate-football-2026-01-02@boise-state-football-calendar": {
-      "fingerprint": "e57ed67a055d697a9f31cf2669a666f5344166de39f5ab666529215243ffb4db",
-      "location_fingerprint": "919c6ef9eed973b5284d631550167739a6f882e497e874a94cf101c730e37eee",
+    "boisestate-football-2025-11-29@boise-state-football-calendar": {
+      "fingerprint": "63226870ed169461b35a7ecec40483c67d16386b0f313492bab26460f510ab9c",
+      "location_fingerprint": "c8ae75e70e4a1a7dc666daf9a8fc720ffc9bf4dd27669627a11c0870c050c530",
       "sequence": 0
     },
-    "boisestate-football-2026-08-29@boise-state-football-calendar": {
-      "fingerprint": "b164fae239a44ee7b5a697421954a320b3aeb5304564906b07e93a8084441ebd",
-      "location_fingerprint": "b67b8341fb7b03a32b22f40484516605e4323b502251a5fb702ed2dc2e01493c",
+    "boisestate-football-2025-12-26@boise-state-football-calendar": {
+      "fingerprint": "86738634e37238f7896435ec99ab4b1164e8dfacb9e21ee0f604fb9262b37611",
+      "location_fingerprint": "c7c12a026aed97ed9f339ed8c09f98c6fe355dd96e9f2d54c40bd21518c6705e",
       "sequence": 0
     },
-    "boisestate-football-2026-09-05@boise-state-football-calendar": {
-      "fingerprint": "b3bd00aefbc73f801d3addf03b208505fdf2611dfcfee694e8fd2f86d6701913",
-      "location_fingerprint": "1513f6bc8066275184f029ff59a35d53c4f691e1404ddd54cb035fd3d18c0586",
-      "location_modified": "20261123T231037Z",
-      "sequence": 4
+    "boisestate-football-2026-09-03@boise-state-football-calendar": {
+      "fingerprint": "f4aefd6c6337e3a4f0c994b649e3b62ff02ce134c01ba1563291bcecc4fdb9a9",
+      "location_fingerprint": "12e029ca91761e67ac83c202972538a70a08375e4fea29161a9cdb6027ab864c",
+      "sequence": 0
     },
     "boisestate-football-2026-09-12@boise-state-football-calendar": {
-      "fingerprint": "979f4392a10d8685c7a5a63e2e459304180fba1b00b8e62307e8bdca07762a33",
-      "location_fingerprint": "b67b8341fb7b03a32b22f40484516605e4323b502251a5fb702ed2dc2e01493c",
-      "location_modified": "20261123T231037Z",
-      "sequence": 24
+      "fingerprint": "7c6ddc9fac1b6da26dcabcf3da67fd63f7de891f302ae3d8c9645bb168b2466b",
+      "location_fingerprint": "0b8b2c39bcf154ed2634347cf39bf9fb5974b28fcea5616d1d4df08d4ea7b869",
+      "location_modified": "20261201T004638Z",
+      "sequence": 26
     },
     "boisestate-football-2026-09-19@boise-state-football-calendar": {
-      "fingerprint": "75e7714357c73c9a3adc298fd16bf471c384b5ae3bc78efe662a82e832ab2962",
-      "location_fingerprint": "b67b8341fb7b03a32b22f40484516605e4323b502251a5fb702ed2dc2e01493c",
-      "location_modified": "20261123T231037Z",
-      "sequence": 21
-    },
-    "boisestate-football-2026-09-26@boise-state-football-calendar": {
-      "fingerprint": "4aec593d8af223367d4a0d1b51217e993c4f206ea2c75ef8656c65885e078c5f",
-      "location_fingerprint": "b67b8341fb7b03a32b22f40484516605e4323b502251a5fb702ed2dc2e01493c",
-      "location_modified": "20261123T231037Z",
+      "fingerprint": "70a14636bb48708f5ce577e812c840c60e6368728aecf0e39b81f1d0a2502b7e",
+      "location_fingerprint": "0b8b2c39bcf154ed2634347cf39bf9fb5974b28fcea5616d1d4df08d4ea7b869",
+      "location_modified": "20261201T004638Z",
       "sequence": 23
     },
-    "boisestate-football-2026-10-03@boise-state-football-calendar": {
-      "fingerprint": "fe363af0d0dccd4ae6973013b52c8f425cadb7c832d1b15cbcea72baef580f05",
-      "location_fingerprint": "9a48aa59504618aff6a31a2902d36d2a089707753843ddb587d4d01c69d2a0b7",
+    "boisestate-football-2026-09-26@boise-state-football-calendar": {
+      "fingerprint": "0443a8d6a0ceb75481a5db32328d0fd432c380cf9c0c2bf4c0fcb46b89a4445c",
+      "location_fingerprint": "36409724312133a6357908c35874a96bbd166f8548d26bdd44db2aeb5e6c263a",
+      "location_modified": "20261201T004638Z",
+      "sequence": 25
+    },
+    "boisestate-football-2026-10-10@boise-state-football-calendar": {
+      "fingerprint": "fb3e9640a9388df160107323cf0b50fecb41648cb80dc5000a6c381bdcb9864f",
+      "location_fingerprint": "0b8b2c39bcf154ed2634347cf39bf9fb5974b28fcea5616d1d4df08d4ea7b869",
       "sequence": 0
     },
     "boisestate-football-2026-10-17@boise-state-football-calendar": {
-      "fingerprint": "2563e7406f496413d5051bcefd9786bfffed1b8bb849f9451937581468c07087",
-      "location_fingerprint": "ec5228ea553cfe6c5c610b4433892321c52545fde7648608393566c2d694b044",
-      "location_modified": "20261123T231037Z",
-      "sequence": 6
+      "fingerprint": "429ea8133e4ea8ea633431bf3006333c7fdfbe73db54aeda0c51fcaa578c7b8b",
+      "location_fingerprint": "1b5bc8c880edcf2516db60e6b5f638ea5ffcc6f796dfad4dcb41fcf903388165",
+      "location_modified": "20261201T004638Z",
+      "sequence": 8
     },
     "boisestate-football-2026-10-24@boise-state-football-calendar": {
-      "fingerprint": "e922f91c9783b2bb0da2cad9dc3005af48af7ad16c1df65e91ec32e58c685a16",
-      "location_fingerprint": "b67b8341fb7b03a32b22f40484516605e4323b502251a5fb702ed2dc2e01493c",
-      "location_modified": "20261123T231037Z",
-      "sequence": 4
+      "fingerprint": "c9563929d9ca7a491fe453f310536ca4657fe26ef98b7b09cdbad8d116ec03a5",
+      "location_fingerprint": "0b8b2c39bcf154ed2634347cf39bf9fb5974b28fcea5616d1d4df08d4ea7b869",
+      "location_modified": "20261201T004638Z",
+      "sequence": 6
     },
     "boisestate-football-2026-10-31@boise-state-football-calendar": {
-      "fingerprint": "3214d3dd12f01a599a94462683c13c0d30cbaf76fbb75e6590b110630b96854c",
-      "location_fingerprint": "b67b8341fb7b03a32b22f40484516605e4323b502251a5fb702ed2dc2e01493c",
-      "location_modified": "20261123T231037Z",
-      "sequence": 21
+      "fingerprint": "1b50836dde19351eab3ca538ce9e4da8877fba922d05919c89631496a255ff1b",
+      "location_fingerprint": "71993a054f23729e5491b5e667baf8ce624d698a5c5b6ad0ffa39f248da7366d",
+      "location_modified": "20261201T004638Z",
+      "sequence": 23
     },
     "boisestate-football-2026-11-07@boise-state-football-calendar": {
-      "fingerprint": "2815ff8bd773ddd2a3bf311fb4d52b3a98b3528b892e699f73d9301292f712d5",
-      "location_fingerprint": "cc590a71affa0da3fefdcb1dfdd696005d92fd7e6fb5b9155727268573308cfc",
-      "location_modified": "20261123T231037Z",
-      "sequence": 20
+      "fingerprint": "40b2a8ad387402975ee89c14c0c5809a2cabb993278bc5c67924db202fbbf21d",
+      "location_fingerprint": "0b8b2c39bcf154ed2634347cf39bf9fb5974b28fcea5616d1d4df08d4ea7b869",
+      "location_modified": "20261201T004638Z",
+      "sequence": 22
     },
     "boisestate-football-2026-11-14@boise-state-football-calendar": {
-      "fingerprint": "3c73be3f6f77e10cab62b345cde8375f5ddde01cf72bdc0ab413f34282001cce",
-      "location_fingerprint": "1166c3371cede522e79e11bc7a02425e4071e3250e29d5b5d8f8d95392b462f1",
-      "location_modified": "20261123T231037Z",
-      "sequence": 19
+      "fingerprint": "0a15a640be7261a231afe56806185dd021d58f7acecc73558a0760a9d451f88e",
+      "location_fingerprint": "9c987103e53e2982c99ef435c59eff41192f54249c513e46462adc20a894e9bc",
+      "location_modified": "20261201T004638Z",
+      "sequence": 21
     },
     "boisestate-football-2026-11-21@boise-state-football-calendar": {
-      "fingerprint": "80a8f06ed325bd37f6f8968d30cfe81e566a9153866319fa6b431499d7223a36",
-      "location_fingerprint": "b67b8341fb7b03a32b22f40484516605e4323b502251a5fb702ed2dc2e01493c",
-      "location_modified": "20261123T231037Z",
-      "sequence": 19
+      "fingerprint": "efe255f38ac77f8dcdeaad1e6d29b98b7102aa1fdb4bd9f32627628e37e1a9ed",
+      "location_fingerprint": "806ad71bea6f997b64e069df19d93056cc83b771055a6d2edb2cd15a07d0dee8",
+      "location_modified": "20261201T004638Z",
+      "sequence": 21
     },
-    "boisestate-football-2026-12-05@boise-state-football-calendar": {
-      "fingerprint": "5ff945a45591c28bc11f173114e00b4bd8fd097e7c7d65f9bfaa7853db8880a1",
-      "location_fingerprint": "b67b8341fb7b03a32b22f40484516605e4323b502251a5fb702ed2dc2e01493c",
+    "boisestate-football-2026-11-27@boise-state-football-calendar": {
+      "fingerprint": "49f4727cad9c6d359c129118facf93743124a293f5df00b43144529a2e79710d",
+      "location_fingerprint": "0b8b2c39bcf154ed2634347cf39bf9fb5974b28fcea5616d1d4df08d4ea7b869",
+      "sequence": 0
+    },
+    "boisestate-football-2026-12-04@boise-state-football-calendar": {
+      "fingerprint": "ee715eea560f0b01123458b1fb131a2704acc05be66738bdcbc9505713346410",
+      "location_fingerprint": "eb945a8cc53782e34136683f386f92f7f921e61b464caf914de98006c0680851",
       "sequence": 0
     },
     "boisestate-football-2027-08-28@boise-state-football-calendar": {
-      "fingerprint": "402596d5c5dbbd429e4b8f5f9eb98a99afd5e246c08960f2a97aa6c0aca67d0a",
+      "fingerprint": "18548e848b74994b447ca04cc2b925aab6b689685a047b9339ed440739b7b497",
       "location_fingerprint": "18897a3ac704012711aecfc785f839a3109b7a1653784cc6554dd3ae618c64c1",
-      "sequence": 0
+      "sequence": 1
     },
     "boisestate-football-2027-09-04@boise-state-football-calendar": {
-      "fingerprint": "075cbb760a63a8de402ab0e042f6561e968c4f65ab10cf3278793ee75188ddb8",
+      "fingerprint": "8afe4b999900cadff7c0fac46fc3f64a8f1eaa73aa5a505fc42322bb2efee9d4",
       "location_fingerprint": "18897a3ac704012711aecfc785f839a3109b7a1653784cc6554dd3ae618c64c1",
-      "sequence": 0
+      "sequence": 1
     },
     "boisestate-football-2027-09-11@boise-state-football-calendar": {
-      "fingerprint": "1173d4eb55cb3855491437d719db4191d7e524fb2c0e8b722b4385f6048f5fdf",
+      "fingerprint": "f770fe08e6adbba688be36a3d5a4bf1dc27077e09ab1bd7b6880bd9bcded5505",
       "location_fingerprint": "18897a3ac704012711aecfc785f839a3109b7a1653784cc6554dd3ae618c64c1",
       "location_modified": "20261123T231037Z",
-      "sequence": 4
+      "sequence": 5
     }
   }
 }
