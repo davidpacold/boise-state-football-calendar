@@ -91,6 +91,20 @@ class ResultTests(unittest.TestCase):
         self.assertEqual(game.result, "")
         self.assertEqual(core_calls, 1)
 
+    def test_played_games_keep_ranks_from_game_time(self):
+        info = {"boise_rank": 17, "opponent_rank": None}
+        poll = {"boise state": 23, "opponent": 5}
+        self.assertEqual(odds.game_ranks(self.game, info, poll, True, True), (17, None))
+
+    def test_upcoming_game_uses_current_poll_with_espn_fallback(self):
+        self.assertEqual(odds.game_ranks(self.game, {"opponent_rank": 9},
+                                         {"boise state": 23}, False, True), (23, 9))
+
+    def test_distant_future_game_has_no_rank(self):
+        poll = {"boise state": 23, "opponent": 5}
+        self.assertEqual(odds.game_ranks(self.game, {"boise_rank": 23}, poll, False, False),
+                         (None, None))
+
     def test_core_final_with_referenced_status_and_scores(self):
         listing = {"items": [{"$ref": "https://test/event"}]}
         event = {"date": "2026-10-04T02:30Z", "competitions": [{"$ref": "https://test/competition"}]}

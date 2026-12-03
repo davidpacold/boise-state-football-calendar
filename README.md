@@ -9,6 +9,7 @@ A self-updating iCalendar feed generated from Boise State Athletics' official fo
 - Boise State publishes listed kickoff times in Mountain Time.
 - Completed games update their calendar titles with the final W/L score.
 - Upcoming games are enriched with available Top 25 rankings and betting lines from ESPN.
+- Played games keep the rankings from game time; games in the next three weeks show the current AP poll, and games further out show no ranking.
 - Rankings and betting lines are supplemental; if ESPN does not publish them yet or is temporarily unavailable, the official Boise State schedule still publishes normally.
 - The full schedule refreshes weekly. A separate five-minute timer checks for games awaiting a final result and refreshes the feed from kickoff through 12 hours afterward (including overtime and games ending after midnight).
 - The game-day timer stops refreshing once the final result is published. TBA games are checked on game day and the following morning.

@@ -331,6 +331,27 @@ def rank_for(name: str, rankings: dict[str, int]) -> int | None:
     return rankings.get(key)
 
 
+def game_ranks(game: calendar.Game, info: dict, rankings: dict[str, int],
+               started: bool, upcoming: bool) -> tuple[int | None, int | None]:
+    """Pick the rankings that applied to this game.
+
+    Played games keep ESPN's per-game ranks (the ranks at kickoff), so a new poll
+    doesn't rewrite history or bump every past event. Games in the near-term window
+    use the current AP poll, falling back to ESPN. Games further out show no rank.
+    """
+    if started:
+        return info.get("boise_rank"), info.get("opponent_rank")
+    if not upcoming:
+        return None, None
+    boise_rank = rank_for(calendar.TEAM, rankings)
+    opponent_rank = rank_for(game.opponent, rankings)
+    if boise_rank is None:
+        boise_rank = info.get("boise_rank")
+    if opponent_rank is None:
+        opponent_rank = info.get("opponent_rank")
+    return boise_rank, opponent_rank
+
+
 def hardened_enrich_games(games: list[calendar.Game]) -> list[calendar.Game]:
     by_season: dict[int, dict[str, dict]] = {}
     official_tv: dict[int, dict[str, str]] = {}
@@ -375,12 +396,8 @@ def hardened_enrich_games(games: list[calendar.Game]) -> list[calendar.Game]:
         if started:
             betting_line = prior_lines.get(game.uid, betting_line)
 
-        boise_rank = rank_for(calendar.TEAM, rankings)
-        opponent_rank = rank_for(game.opponent, rankings)
-        if boise_rank is None:
-            boise_rank = info.get("boise_rank")
-        if opponent_rank is None:
-            opponent_rank = info.get("opponent_rank")
+        boise_rank, opponent_rank = game_ranks(game, info, rankings, started,
+                                               game_date <= scoreboard_end)
 
         enriched_games.append(calendar.replace(
             game,
