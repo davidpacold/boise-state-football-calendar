@@ -254,21 +254,33 @@ def game_has_started(game: calendar.Game, now: datetime) -> bool:
     return now >= kickoff
 
 
-def previous_final_results() -> dict[str, str]:
+def previous_final_results() -> dict[str, tuple[str, str]]:
+    """Map UID -> (final result, published SUMMARY) from the existing feed."""
     if not calendar.OUTPUT_PATH.exists():
         return {}
-    results = {}
-    uid = ""
+    results: dict[str, tuple[str, str]] = {}
+    uid = summary = ""
     for line in unfold_ics(calendar.OUTPUT_PATH.read_text(encoding="utf-8")):
         if line == "BEGIN:VEVENT":
-            uid = ""
+            uid = summary = ""
         elif line.startswith("UID:"):
             uid = line[4:]
+        elif line.startswith("SUMMARY:"):
+            summary = line[8:].replace("\\,", ",").replace("\\;", ";")
         elif uid and line.startswith("DESCRIPTION:"):
             match = re.search(r"(?:^| \| )Final: ([WLT] \d+-\d+)(?: \| |$)", line[12:])
             if match:
-                results[uid] = match.group(1)
+                results[uid] = (match.group(1), summary)
     return results
+
+
+def prior_result_for(game: calendar.Game, prior_results: dict[str, tuple[str, str]]) -> str:
+    """Reuse a published final only if it was published for the same opponent."""
+    result, summary = prior_results.get(game.uid, ("", ""))
+    opponent = calendar.normalized_opponent(game.opponent).lower()
+    if result and opponent and opponent in summary.lower():
+        return result
+    return ""
 
 
 def core_date_result(date_str: str) -> str:
@@ -356,7 +368,8 @@ def hardened_enrich_games(games: list[calendar.Game]) -> list[calendar.Game]:
 
         official_result = game.result if game.result and game.result != "-" else ""
         if (started and now.date() - timedelta(days=1) <= game_date <= now.date()
-                and not official_result and not info.get("result") and game.uid not in prior_results):
+                and not official_result and not info.get("result")
+                and not prior_result_for(game, prior_results)):
             info["result"] = core_date_result(game.date)
         betting_line = info.get("betting_line", "")
         if started:
@@ -371,7 +384,7 @@ def hardened_enrich_games(games: list[calendar.Game]) -> list[calendar.Game]:
 
         enriched_games.append(calendar.replace(
             game,
-            result=official_result or info.get("result", "") or prior_results.get(game.uid, ""),
+            result=official_result or info.get("result", "") or prior_result_for(game, prior_results),
             boise_rank=boise_rank,
             opponent_rank=opponent_rank,
             betting_line=betting_line,

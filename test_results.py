@@ -74,14 +74,22 @@ class ResultTests(unittest.TestCase):
         self.assertEqual(core_calls, 1)
 
     def test_published_final_survives_source_outage(self):
-        game, core_calls = self.enrich("2026-10-04T01:00", {}, {self.game.uid: "W 35-17"})
+        prior = {self.game.uid: ("W 35-17", "🟢 W 35-17 · Boise State vs Opponent")}
+        game, core_calls = self.enrich("2026-10-04T01:00", {}, prior)
         self.assertEqual(game.result, "W 35-17")
         self.assertEqual(core_calls, 0)
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "feed.ics"
             path.write_text(self.text(game))
             with patch.object(calendar, "OUTPUT_PATH", path):
-                self.assertEqual(odds.previous_final_results(), {self.game.uid: "W 35-17"})
+                self.assertEqual(odds.previous_final_results(), prior)
+
+    def test_published_final_for_different_opponent_is_not_reused(self):
+        # A final published from another school's page must not stick to this game.
+        prior = {self.game.uid: ("W 52-28", "🟢 W 52-28 · Boise State vs West Virginia")}
+        game, core_calls = self.enrich("2026-10-04T01:00", {}, prior)
+        self.assertEqual(game.result, "")
+        self.assertEqual(core_calls, 1)
 
     def test_core_final_with_referenced_status_and_scores(self):
         listing = {"items": [{"$ref": "https://test/event"}]}

@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import time
 from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -22,6 +23,8 @@ TIMEZONE = "America/Denver"
 TEAM = "Boise State"
 ESPN_TEAM_ID = "68"
 ESPN_SCOREBOARD_LOOKAHEAD_DAYS = 21
+FETCH_ATTEMPTS = 5
+FETCH_RETRY_SECONDS = 5
 MONTHS = {m: i for i, m in enumerate(("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"), 1)}
 
 
@@ -76,13 +79,53 @@ def parse_kickoff(time_raw: str) -> str | None:
     return f"{hour:02d}:{minute:02d}"
 
 
+class WrongSchoolError(RuntimeError):
+    """broncosports.com served another school's page (shared CDN cache mix-up)."""
+
+
+def page_school(soup: BeautifulSoup) -> str:
+    meta = soup.find("meta", attrs={"property": "og:site_name"})
+    if meta and meta.get("content"):
+        return clean(meta["content"])
+    return clean(soup.title.get_text(" ", strip=True)) if soup.title else ""
+
+
+def is_boise_state_page(soup: BeautifulSoup) -> bool:
+    return "boise state" in page_school(soup).lower()
+
+
+def fetch_boise_page(url: str, *, attempts: int = FETCH_ATTEMPTS) -> BeautifulSoup | None:
+    """Fetch a broncosports.com page, rejecting pages that belong to another school.
+
+    The Sidearm CDN intermittently returns other schools' schedules (Montana State,
+    FCS/SEC/Big 12 teams) at Boise State URLs with HTTP 200. Retry with a cache-busting
+    query, and fail rather than publish another team's schedule. Returns None on 404.
+    """
+    last_school = ""
+    for attempt in range(attempts):
+        params = {"_": f"{int(time.time())}{attempt}"} if attempt else None
+        r = requests.get(url, params=params, timeout=30,
+                         headers={"User-Agent": "BoiseStateFootballCalendar/1.0"})
+        if r.status_code == 404:
+            return None
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        if is_boise_state_page(soup):
+            return soup
+        last_school = page_school(soup) or "unknown site"
+        print(f"Warning: {url} returned {last_school!r} (attempt {attempt + 1}/{attempts})")
+        if attempt + 1 < attempts:
+            time.sleep(FETCH_RETRY_SECONDS * (attempt + 1))
+    raise WrongSchoolError(f"{url} kept returning {last_school!r} instead of Boise State")
+
+
 def fetch_schedule(season: int, *, allow_missing: bool = False) -> list[Game]:
     url = f"{SOURCE_URL}/{season}"
-    r = requests.get(url, timeout=30, headers={"User-Agent": "BoiseStateFootballCalendar/1.0"})
-    if allow_missing and r.status_code == 404:
-        return []
-    r.raise_for_status()
-    soup = BeautifulSoup(r.text, "html.parser")
+    soup = fetch_boise_page(url)
+    if soup is None:
+        if allow_missing:
+            return []
+        raise RuntimeError(f"Boise State schedule not found: {url}")
     page_text = clean(soup.get_text(" ", strip=True))
     m = re.search(r"\b(20\d{2})\s+Football Schedule\b", page_text, re.I)
     if not m:
@@ -163,15 +206,11 @@ def fetch_official_tv_networks(season: int, games: list[Game]) -> dict[str, str]
     if not games:
         return {}
     try:
-        r = requests.get(
-            f"{SCHEDULE_URL}/{season}",
-            timeout=30,
-            headers={"User-Agent": "BoiseStateFootballCalendar/1.0"},
-        )
-        r.raise_for_status()
-        soup = BeautifulSoup(r.text, "html.parser")
-    except requests.RequestException as exc:
+        soup = fetch_boise_page(f"{SCHEDULE_URL}/{season}")
+    except (requests.RequestException, WrongSchoolError) as exc:
         print(f"Warning: Boise State TV data unavailable for {season}: {exc}")
+        return {}
+    if soup is None:
         return {}
 
     opponent_names = {normalized_opponent(g.opponent).lower() for g in games}
