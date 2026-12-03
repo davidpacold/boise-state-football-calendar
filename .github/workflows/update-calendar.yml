@@ -19,6 +19,11 @@ on:
   schedule:
     - cron: "0 12 * * 1"
   workflow_dispatch:
+    inputs:
+      deploy:
+        description: "Redeploy GitHub Pages even if the feed is unchanged"
+        type: boolean
+        default: true
   workflow_call:
 
 permissions:
@@ -63,14 +68,14 @@ jobs:
             git push origin main
           fi
       - name: Configure GitHub Pages
-        if: steps.changes.outputs.publish == 'true' || github.event_name != 'schedule'
+        if: steps.changes.outputs.publish == 'true' || github.event_name == 'push' || inputs.deploy == true
         uses: actions/configure-pages@v6
       - name: Upload Pages artifact
-        if: steps.changes.outputs.publish == 'true' || github.event_name != 'schedule'
+        if: steps.changes.outputs.publish == 'true' || github.event_name == 'push' || inputs.deploy == true
         uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       - name: Deploy GitHub Pages
-        if: steps.changes.outputs.publish == 'true' || github.event_name != 'schedule'
+        if: steps.changes.outputs.publish == 'true' || github.event_name == 'push' || inputs.deploy == true
         id: deployment
         uses: actions/deploy-pages@v5

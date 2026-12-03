@@ -12,6 +12,7 @@ A self-updating iCalendar feed generated from Boise State Athletics' official fo
 - Played games keep the rankings from game time; games in the next three weeks show the current AP poll, and games further out show no ranking.
 - Rankings and betting lines are supplemental; if ESPN does not publish them yet or is temporarily unavailable, the official Boise State schedule still publishes normally.
 - The full schedule refreshes weekly. A separate five-minute timer checks for games awaiting a final result and refreshes the feed from kickoff through 12 hours afterward (including overtime and games ending after midnight).
+- A Cloudflare Worker cron (`timer/`) triggers that check every five minutes, because GitHub's own scheduled runs are often delayed by hours. It only dispatches while a game is in progress without a final score, and stops once the final is published. Setup: `cd timer && npx wrangler login && npx wrangler secret put GITHUB_TOKEN && npx wrangler deploy` (fine-grained token for this repo with Actions: read & write, Contents: read).
 - The game-day timer stops refreshing once the final result is published. TBA games are checked on game day and the following morning.
 - Final scores keep updating after kickoff; betting lines are frozen at kickoff. Previously published final results survive temporary source outages.
 - GitHub's scheduled checks can be delayed, and subscribers see changes when their calendar app next refreshes the feed.
