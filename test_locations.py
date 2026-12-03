@@ -36,15 +36,28 @@ class LocationTests(unittest.TestCase):
         self.assertIn("LAST-MODIFIED", event)
         self.assertTrue(all(len(line.encode()) <= 75 for line in text.split("\r\n")))
 
-    def test_repeated_generation_preserves_location_state_and_sequence(self):
-        first = self.render()
-        self.assertEqual(locations.enrich_calendar(first, {}, self.state), first)
+    def regenerate_state(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "state.json"
             path.write_text(json.dumps(self.state))
             with patch.object(generator, "STATE_PATH", path):
                 self.state = generator.update_state([self.game])
+
+    def test_repeated_generation_preserves_location_state_and_sequence(self):
+        self.regenerate_state()  # one-time migration adds the DTSTAMP "modified" time
+        first = self.render()
+        self.assertEqual(locations.enrich_calendar(first, {}, self.state), first)
+        self.regenerate_state()
         self.assertEqual(self.render(), first)
+
+    def test_dtstamp_tracks_last_content_change(self):
+        self.regenerate_state()
+        stamp = self.state["events"][self.game.uid]["modified"]
+        self.assertIn(f"DTSTAMP:{stamp}", self.render())
+        self.state["events"][self.game.uid]["modified"] = "20200101T000000Z"
+        self.game = generator.replace(self.game, result="W 30-10")
+        self.regenerate_state()
+        self.assertNotEqual(self.state["events"][self.game.uid]["modified"], "20200101T000000Z")
 
     def test_away_and_changed_coordinates_update_once(self):
         self.game = generator.replace(self.game, location="Fort Collins, Colo.")

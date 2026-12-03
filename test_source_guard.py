@@ -38,6 +38,13 @@ class SourceGuardTests(unittest.TestCase):
         with patch.object(calendar.requests, "get", return_value=page("", status=404)):
             self.assertEqual(calendar.fetch_schedule(2027, allow_missing=True), [])
 
+    def test_unpublished_next_season_showing_other_year_is_skipped(self):
+        # Boise State page, but it shows the 2026 schedule for a 2027 request.
+        with patch.object(calendar.requests, "get", return_value=page("Boise State University Athletics")):
+            self.assertEqual(calendar.fetch_schedule(2027, allow_missing=True), [])
+            with self.assertRaises(RuntimeError):
+                calendar.fetch_schedule(2027)
+
     def test_tv_lookup_skips_other_school_page(self):
         game = calendar.Game(2026, "2026-09-05", "13:30", "Away", "Oregon", "", "", "")
         with patch.object(calendar.requests, "get", return_value=page("Montana State University Athletics")):

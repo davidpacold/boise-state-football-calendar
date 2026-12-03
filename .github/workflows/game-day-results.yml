@@ -2,7 +2,9 @@ name: Check game-day final results
 
 on:
   schedule:
-    - cron: "2-57/5 * * * *"
+    # Backup only: the Cloudflare Worker in timer/ dispatches this every five
+    # minutes during games. GitHub's own cron is delayed/dropped too often to rely on.
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 permissions:

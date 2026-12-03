@@ -105,6 +105,12 @@ class ResultTests(unittest.TestCase):
         self.assertEqual(odds.game_ranks(self.game, {"boise_rank": 23}, poll, False, False),
                          (None, None))
 
+    def test_tba_game_counts_as_started_on_game_day(self):
+        tba = calendar.replace(self.game, time=None)
+        self.assertFalse(odds.game_has_started(tba, self.now("2026-10-02T23:59")))
+        self.assertTrue(odds.game_has_started(tba, self.now("2026-10-03T00:00")))
+        self.assertTrue(odds.game_has_started(tba, self.now("2026-10-04T09:00")))
+
     def test_core_final_with_referenced_status_and_scores(self):
         listing = {"items": [{"$ref": "https://test/event"}]}
         event = {"date": "2026-10-04T02:30Z", "competitions": [{"$ref": "https://test/competition"}]}

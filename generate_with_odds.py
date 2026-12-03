@@ -247,7 +247,8 @@ def previous_betting_lines() -> dict[str, str]:
 
 def game_has_started(game: calendar.Game, now: datetime) -> bool:
     if game.time is None:
-        return datetime.strptime(game.date, "%Y-%m-%d").date() < now.date()
+        # TBA: treat as started from local midnight on game day, like the game-day gate.
+        return datetime.strptime(game.date, "%Y-%m-%d").date() <= now.date()
     hh, mm = map(int, game.time.split(":"))
     d = datetime.strptime(game.date, "%Y-%m-%d")
     kickoff = datetime(d.year, d.month, d.day, hh, mm, tzinfo=ZoneInfo(calendar.TIMEZONE))

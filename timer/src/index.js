@@ -74,10 +74,16 @@ async function github(env, path, init = {}) {
   return response;
 }
 
+// Only the calendar workflows matter; an unrelated run must not block score checks.
+// Any status other than "completed" (queued, in_progress, waiting, pending,
+// requested) means a check is already on its way.
+const ACTIVE_WORKFLOWS = [WORKFLOW, "update-calendar.yml"];
+
 async function runInFlight(env) {
-  for (const status of ["queued", "in_progress"]) {
-    const response = await github(env, `/actions/runs?status=${status}&per_page=1`);
-    if ((await response.json()).total_count > 0) return true;
+  for (const workflow of ACTIVE_WORKFLOWS) {
+    const response = await github(env, `/actions/workflows/${workflow}/runs?per_page=10`);
+    const { workflow_runs: runs = [] } = await response.json();
+    if (runs.some((run) => run.status !== "completed")) return true;
   }
   return false;
 }
@@ -98,6 +104,9 @@ export async function tick(env, nowMs = Date.now()) {
 
 export default {
   async scheduled(_event, env, ctx) {
-    ctx.waitUntil(tick(env).then((msg) => console.log(msg)));
+    ctx.waitUntil(tick(env).then(
+      (msg) => console.log(msg),
+      (error) => console.error(`tick failed: ${error.message}`),
+    ));
   },
 };

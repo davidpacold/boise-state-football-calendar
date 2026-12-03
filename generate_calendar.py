@@ -6,7 +6,7 @@ import json
 import re
 import time
 from dataclasses import asdict, dataclass, replace
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -134,6 +134,9 @@ def fetch_schedule(season: int, *, allow_missing: bool = False) -> list[Game]:
         raise RuntimeError(f"Could not determine season for {url}")
     page_season = int(m.group(1))
     if page_season != season:
+        if allow_missing:
+            print(f"Note: {season} schedule not published yet ({url} shows {page_season})")
+            return []
         raise RuntimeError(f"Requested {season} schedule but Boise State returned {page_season}")
     table = soup.find("table")
     if table is None:
@@ -462,16 +465,26 @@ def load_state() -> dict:
 
 def update_state(games: list[Game]) -> dict:
     old = load_state().get("events", {})
+    now = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     new = {}
     for g in games:
         prior = old.get(g.uid, {})
         seq = int(prior.get("sequence", 0))
+        entry = {**prior, "fingerprint": g.fingerprint, "sequence": seq}
         if prior and prior.get("fingerprint") != g.fingerprint:
-            seq += 1
-        new[g.uid] = {**prior, "fingerprint": g.fingerprint, "sequence": seq}
+            entry["sequence"] = seq + 1
+            entry["modified"] = now
+        entry.setdefault("modified", now)
+        new[g.uid] = entry
     state = {"events": new}
     STATE_PATH.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n")
     return state
+
+
+def dtstamp(entry: dict, game_day: datetime) -> str:
+    # RFC 5545: DTSTAMP is when this event's data was produced. Use the time its
+    # content last changed (stable between runs, so unchanged feeds stay unchanged).
+    return entry.get("modified") or f"{game_day.strftime('%Y%m%d')}T000000Z"
 
 
 def render(games: list[Game], state: dict) -> str:
@@ -515,7 +528,7 @@ def render(games: list[Game], state: dict) -> str:
             desc.append("TV source: Boise State Athletics / ESPN fallback")
         lines += [
             "BEGIN:VEVENT", f"UID:{g.uid}", f"SEQUENCE:{state['events'][g.uid]['sequence']}",
-            f"DTSTAMP:{d.strftime('%Y%m%d')}T000000Z", f"SUMMARY:{esc(title(g))}",
+            f"DTSTAMP:{dtstamp(state['events'][g.uid], d)}", f"SUMMARY:{esc(title(g))}",
         ]
         if g.time is None:
             lines += [
