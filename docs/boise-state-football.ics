@@ -798,16 +798,15 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-12-04@boise-state-football-calendar
-SEQUENCE:3
-DTSTAMP:20261205T014450Z
-SUMMARY:🏈 Boise State vs San Diego State · 📺 CBS · 🎲 BOIS -17.
- 5
+SEQUENCE:4
+DTSTAMP:20261205T103446Z
+SUMMARY:🟢 W 28-17 · Boise State vs San Diego State
 DTSTART;TZID=America/Denver:20261204T180000
 DTEND;TZID=America/Denver:20261204T220000
-DESCRIPTION:Pac-12 Championship | TV: CBS | Betting line: BOIS -17.5 | Se
- ason: 2026 | Schedule source: Boise State Athletics | https://broncospor
- ts.com/sports/football/schedule/text/2026 | Rankings/odds source: ESPN |
-  TV source: Boise State Athletics / ESPN fallback
+DESCRIPTION:Pac-12 Championship | Final: W 28-17 | Season: 2026 | Schedul
+ e source: Boise State Athletics | https://broncosports.com/sports/footba
+ ll/schedule/text/2026 | Rankings/odds source: ESPN | TV source: Boise St
+ ate Athletics / ESPN fallback
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
