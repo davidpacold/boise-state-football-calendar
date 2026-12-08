@@ -181,11 +181,17 @@
       "sequence": 2
     },
     "boisestate-football-2026-12-04@boise-state-football-calendar": {
-      "fingerprint": "f2116772ef4055f9c5c0678e77c27910556148707c6917d9f96ef113b3369cde",
+      "fingerprint": "b6e8113ef437253c99307ebd9cb095585f56ab8712a59e75276f8ff507b8851c",
       "location_fingerprint": "60818012880d82f95789d2f11ef7f3aee92709b2e03a71fd40eb56ba3138ef31",
       "location_modified": "20261203T172707Z",
-      "modified": "20261205T103446Z",
-      "sequence": 4
+      "modified": "20261208T010225Z",
+      "sequence": 5
+    },
+    "boisestate-football-2026-12-19@boise-state-football-calendar": {
+      "fingerprint": "993808d3560e44dec44c971647d9f1c5ffb0bee324d0662225b0c60a96ce5717",
+      "location_fingerprint": "868ace64eacf9f46e435aeec402f002cb72f5d076b00b004b9b8967d7186301f",
+      "modified": "20261208T010225Z",
+      "sequence": 0
     },
     "boisestate-football-2027-08-28@boise-state-football-calendar": {
       "fingerprint": "b97b22b4e419279e6055924bae467e65b2c42d957fa23b8c7ca355752d6966fa",
