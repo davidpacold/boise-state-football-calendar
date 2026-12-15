@@ -436,14 +436,13 @@ LOCATION:Inglewood\, Calif. (SoFi Stadium)
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-09-05@boise-state-football-calendar
-SEQUENCE:2
-DTSTAMP:20261203T185423Z
+SEQUENCE:3
+DTSTAMP:20261215T091635Z
 SUMMARY:🔴 L 27-34 · Boise State at #2/2 Oregon
 DTSTART;TZID=America/Denver:20260905T133000
 DTEND;TZID=America/Denver:20260905T173000
 DESCRIPTION:Final: L 27-34 | Season: 2026 | Schedule source: Boise State 
- Athletics | https://broncosports.com/sports/football/schedule/text/2026 
- | Rankings/odds source: ESPN
+ Athletics | https://broncosports.com/sports/football/schedule/text/2026
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -555,15 +554,14 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-10-03@boise-state-football-calendar
-SEQUENCE:2
-DTSTAMP:20261203T185423Z
-SUMMARY:🟢 W 37-18 · #22 Boise State vs Utah State
+SEQUENCE:3
+DTSTAMP:20261215T091635Z
+SUMMARY:🟢 W 37-18 · Boise State vs Utah State
 DTSTART;TZID=America/Denver:20261003T173000
 DTEND;TZID=America/Denver:20261003T213000
 DESCRIPTION:Final: W 37-18 | Season: 2026 | Schedule source: Boise State 
  Athletics | https://broncosports.com/sports/football/schedule/text/2026 
- | Rankings/odds source: ESPN | TV source: Boise State Athletics / ESPN f
- allback
+ | TV source: Boise State Athletics / ESPN fallback
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -586,15 +584,14 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-10-10@boise-state-football-calendar
-SEQUENCE:2
-DTSTAMP:20261203T185423Z
-SUMMARY:🟢 W 38-31 · #23 Boise State at Fresno State
+SEQUENCE:3
+DTSTAMP:20261215T091635Z
+SUMMARY:🟢 W 38-31 · Boise State at Fresno State
 DTSTART;TZID=America/Denver:20261010T203000
 DTEND;TZID=America/Denver:20261011T003000
 DESCRIPTION:Final: W 38-31 | Season: 2026 | Schedule source: Boise State 
  Athletics | https://broncosports.com/sports/football/schedule/text/2026 
- | Rankings/odds source: ESPN | TV source: Boise State Athletics / ESPN f
- allback
+ | TV source: Boise State Athletics / ESPN fallback
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -617,14 +614,13 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-10-24@boise-state-football-calendar
-SEQUENCE:9
-DTSTAMP:20261203T185423Z
-SUMMARY:🟢 W 31-10 · #21 Boise State at Washington State
+SEQUENCE:10
+DTSTAMP:20261215T091635Z
+SUMMARY:🟢 W 31-10 · Boise State at Washington State
 DTSTART;TZID=America/Denver:20261024T160000
 DTEND;TZID=America/Denver:20261024T200000
 DESCRIPTION:Final: W 31-10 | Season: 2026 | Schedule source: Boise State 
- Athletics | https://broncosports.com/sports/football/schedule/text/2026 
- | Rankings/odds source: ESPN
+ Athletics | https://broncosports.com/sports/football/schedule/text/2026
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -647,15 +643,14 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-10-31@boise-state-football-calendar
-SEQUENCE:26
-DTSTAMP:20261203T185423Z
-SUMMARY:🟢 W 46-45 · #20 Boise State vs Texas State
+SEQUENCE:27
+DTSTAMP:20261215T091635Z
+SUMMARY:🟢 W 46-45 · Boise State vs Texas State
 DTSTART;TZID=America/Denver:20261031T200000
 DTEND;TZID=America/Denver:20261101T000000
 DESCRIPTION:Final: W 46-45 | Season: 2026 | Schedule source: Boise State 
  Athletics | https://broncosports.com/sports/football/schedule/text/2026 
- | Rankings/odds source: ESPN | TV source: Boise State Athletics / ESPN f
- allback
+ | TV source: Boise State Athletics / ESPN fallback
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -678,14 +673,13 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-11-07@boise-state-football-calendar
-SEQUENCE:25
-DTSTAMP:20261203T185423Z
-SUMMARY:🟢 W 64-38 · #25 Boise State at Colorado State
+SEQUENCE:26
+DTSTAMP:20261215T091635Z
+SUMMARY:🟢 W 64-38 · Boise State at Colorado State
 DTSTART;TZID=America/Denver:20261107T160000
 DTEND;TZID=America/Denver:20261107T200000
 DESCRIPTION:Final: W 64-38 | Season: 2026 | Schedule source: Boise State 
- Athletics | https://broncosports.com/sports/football/schedule/text/2026 
- | Rankings/odds source: ESPN
+ Athletics | https://broncosports.com/sports/football/schedule/text/2026
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -708,14 +702,13 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-11-14@boise-state-football-calendar
-SEQUENCE:24
-DTSTAMP:20261203T185423Z
-SUMMARY:🟢 W 46-41 · #24 Boise State vs Oregon State
+SEQUENCE:25
+DTSTAMP:20261215T091635Z
+SUMMARY:🟢 W 46-41 · Boise State vs Oregon State
 DTSTART;TZID=America/Denver:20261114T160000
 DTEND;TZID=America/Denver:20261114T200000
 DESCRIPTION:Final: W 46-41 | Season: 2026 | Schedule source: Boise State 
- Athletics | https://broncosports.com/sports/football/schedule/text/2026 
- | Rankings/odds source: ESPN
+ Athletics | https://broncosports.com/sports/football/schedule/text/2026
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -738,15 +731,14 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-11-21@boise-state-football-calendar
-SEQUENCE:24
-DTSTAMP:20261203T185423Z
-SUMMARY:🔴 L 20-22 · #17 Boise State vs San Diego State
+SEQUENCE:25
+DTSTAMP:20261215T091635Z
+SUMMARY:🔴 L 20-22 · Boise State vs San Diego State
 DTSTART;TZID=America/Denver:20261121T193000
 DTEND;TZID=America/Denver:20261121T233000
 DESCRIPTION:Final: L 20-22 | Season: 2026 | Schedule source: Boise State 
  Athletics | https://broncosports.com/sports/football/schedule/text/2026 
- | Rankings/odds source: ESPN | TV source: Boise State Athletics / ESPN f
- allback
+ | TV source: Boise State Athletics / ESPN fallback
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -828,13 +820,13 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-12-19@boise-state-football-calendar
-SEQUENCE:0
-DTSTAMP:20261208T010225Z
-SUMMARY:🏈 #21 Boise State at #5 Texas · 📺 TNT · 🎲 TEX -20.5
+SEQUENCE:1
+DTSTAMP:20261215T091635Z
+SUMMARY:🏈 #21 Boise State at #5 Texas · 📺 TNT · 🎲 TEX -18.5
 DTSTART;TZID=America/Denver:20261219T133000
 DTEND;TZID=America/Denver:20261219T173000
 DESCRIPTION:College Football Playoff | Boise State rank: #21 | Opponent r
- ank: #5 | TV: TNT | Betting line: TEX -20.5 | Season: 2026 | Schedule so
+ ank: #5 | TV: TNT | Betting line: TEX -18.5 | Season: 2026 | Schedule so
  urce: Boise State Athletics | https://broncosports.com/sports/football/s
  chedule/text/2026 | Rankings/odds source: ESPN | TV source: Boise State 
  Athletics / ESPN fallback
