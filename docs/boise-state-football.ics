@@ -820,12 +820,12 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-12-19@boise-state-football-calendar
-SEQUENCE:1
-DTSTAMP:20261215T091635Z
-SUMMARY:🏈 #21 Boise State at #5 Texas · 📺 TNT · 🎲 TEX -18.5
+SEQUENCE:2
+DTSTAMP:20261219T235104Z
+SUMMARY:🏈 #12 Boise State at #5 Texas · 📺 TNT · 🎲 TEX -18.5
 DTSTART;TZID=America/Denver:20261219T133000
 DTEND;TZID=America/Denver:20261219T173000
-DESCRIPTION:College Football Playoff | Boise State rank: #21 | Opponent r
+DESCRIPTION:College Football Playoff | Boise State rank: #12 | Opponent r
  ank: #5 | TV: TNT | Betting line: TEX -18.5 | Season: 2026 | Schedule so
  urce: Boise State Athletics | https://broncosports.com/sports/football/s
  chedule/text/2026 | Rankings/odds source: ESPN | TV source: Boise State 
