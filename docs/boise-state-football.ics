@@ -820,15 +820,14 @@ LAST-MODIFIED:20261203T172707Z
 END:VEVENT
 BEGIN:VEVENT
 UID:boisestate-football-2026-12-19@boise-state-football-calendar
-SEQUENCE:3
-DTSTAMP:20261220T044835Z
+SEQUENCE:4
+DTSTAMP:20261221T203955Z
 SUMMARY:🔴 L 18-44 · #12 Boise State at #5 Texas
 DTSTART;TZID=America/Denver:20261219T133000
 DTEND;TZID=America/Denver:20261219T173000
 DESCRIPTION:College Football Playoff | Final: L 18-44 | Season: 2026 | Sc
  hedule source: Boise State Athletics | https://broncosports.com/sports/f
- ootball/schedule/text/2026 | Rankings/odds source: ESPN | TV source: Boi
- se State Athletics / ESPN fallback
+ ootball/schedule/text/2026 | Rankings/odds source: ESPN
 URL:https://broncosports.com/sports/football/schedule/text/2026
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
